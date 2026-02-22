@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightgray;
+  text-align: center;
+  margin-top: 40px;
+}
+
+h1 {
+  color: black;
+}
+
+.input-group {
+  margin: 0 auto 20px auto;
+  width: 60%;
+}
+
+table {
+  margin: 20px auto;
+  width: 60%;
+  background-color: white;
+}
+
+td {
+  padding: 10px;
+}
+
+tr:hover {
+  background-color: lightyellow;
+}
+
+td button {
+  margin: 2px;
+}
